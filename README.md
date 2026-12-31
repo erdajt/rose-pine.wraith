@@ -10,17 +10,13 @@ rosé pine for [wraith](https://github.com/erdajt/wraith).
 
 ## use it
 
-wraith brings it with [themes.wraith](https://github.com/erdajt/themes.wraith), so `/theme` lists it without this package. for a copy of your own declare it in `init.lua` and choose it in `config.yaml`:
+the configuration wraith starts with has this line. add it to the list in your own `require("shroud").setup`, or run `/shroud add erdajt/rose-pine.wraith`:
 
 ```lua
-require("shroud").setup({
-	{ "erdajt/rose-pine.wraith", config = true, priority = 1000 },
-})
+{ "erdajt/rose-pine.wraith" }
 ```
 
-```yaml
-theme: rose-pine
-```
+`/theme rose-pine` uses it. every theme is one file in `colors`, and wraith reads only the one in use.
 
 ## colors
 
